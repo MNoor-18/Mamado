@@ -2,7 +2,7 @@ import Image from 'next/image';
 
 const SkillCard = ({name, img, info}: {name: string, img: string, info: string}) => {
 
-  const isItBgDark = (param) => {
+  const isItBgDark = (param: string) => {
     if(param.toLowerCase() === "next.js" || param.toLowerCase() === "github" ){
       return true
     }

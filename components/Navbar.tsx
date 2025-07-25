@@ -49,24 +49,24 @@ const Navbar = () => {
 
         </div>
 
-              {menuIsOpen && (
-                <div className="w-screen h-[calc(100vh-80px)] fixed top-22 left-0 page-bg flex items-center justify-center"
-                  onClick={() => setMenuIsOpen(false) }>
-                  <div className="w-sm h-fit flex flex-col gap-4 items-center">
-                    {navLinks.map((link) => {
-                        // I have to change 
-                        return(<Link className="navLinks text-lg" href={link.id} key={link.title} >{link.title}</Link>)
-                    })}
+      {menuIsOpen && (
+        <div className="w-screen h-[calc(100vh-80px)] fixed top-22 left-0 page-bg flex items-center justify-center"
+          onClick={() => setMenuIsOpen(false) }>
+          <div className="w-sm h-fit flex flex-col gap-4 items-center">
+            {navLinks.map((link) => {
+                // I have to change 
+                return(<Link className="navLinks text-lg" href={link.id} key={link.title} >{link.title}</Link>)
+            })}
 
-                    <button
-                        type="button"
-                        className="text-white mt-2"
-                    >
-                        <FaGlobe size={24} />
-                    </button>
-                  </div>
-                </div>
-              )}
+            <button
+                type="button"
+                className="text-white mt-2"
+            >
+                <FaGlobe size={24} />
+            </button>
+          </div>
+        </div>
+      )}
     </header>
   )
 }
