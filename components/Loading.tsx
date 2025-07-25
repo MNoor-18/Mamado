@@ -3,6 +3,7 @@ const Loading = () => (
     <h1 className="text-5xl animate-pulse md:7xl font-bold text-transparent bg-clip-text bg-gradient-to-b from-white to-[#5ffbfc]">
       N
     </h1>
+    <p className="text-white">under maintenance</p>
   </div>
 )
 
