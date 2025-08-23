@@ -1,72 +1,51 @@
-// Slangs means Single values languages words
-interface Slangs {
-    ar: string,
-    en: string,
-}
-
-interface Link {
+interface NavbarLink {
     title: string;
     id: string
 }
 
-export interface INavlinks {
-    en: Link[];
-    ar: Link[];
-}
+export type INavbarLinks =  NavbarLink[];
 
-export interface IDeveloper {
-    name: Slangs;
-    fullName: Slangs;
-    intro1: Slangs;
-    intro2: Slangs;    
-    description: Slangs;
-    phone: Slangs;
-    email: Slangs;
-    location: Slangs;
-    generalTitle: Slangs;
-    specialization: Slangs;
+// THIS FOR CONSTANTS DATA
+export interface IHero {
+    title: string;
+    subtitle: string;
+    intro: string;
 }
 
 export interface IAboutMe {
-    title: Slangs;
-    subtitle: Slangs;
-    skillsTitle: Slangs;
-    description: Slangs;
-    myData: Slangs;
+    title: string;
+    subtitle: string;
+    skillsTitle: string;
+    description: string;
+    myData: string;
 }
 
-interface Skill {
-    name: string;
-    img: string;
-    info: Slangs;
+export interface IAchievement {
+    title: string;
+    description: string;
+    imageSRC: string
 }
 
-export type Skills = Skill[];
+export interface IAchievements {
+    title: string;
+    theAchievements: IAchievement[]
+}
 
 export interface IService {
-    title: Slangs;
-    subtitle: Slangs;
-    services: Slangs[]
+    title: string;
+    subtitle: string;
+    services: string[]
 }
 
-export interface IPortfolio {
-    title: Slangs;
-    projects: {
-        name: Slangs;
-        imgSrc: string;
-        description: Slangs;
-        link: string;
-    }[];
-}
 export interface IContact {
-    title: Slangs;
-    subtitle: Slangs;
-    label?: Slangs;
+    title: string;
+    subtitle: string;
+    label?: string;
     form: {
-        nameP: Slangs;
-        emailP: Slangs;
-        messageP: Slangs;
-        submitBtn: Slangs;
+        nameP: string;
+        emailP: string;
+        messageP: string;
+        submitBtn: string;
     };
 }
 
@@ -76,6 +55,6 @@ export interface ISocialMedia {
     wts: string;
     x: string;
     lin: string;
-};
-export type ICopyrightMessage = Slangs;
+}
 
+export type ICopyright = string;

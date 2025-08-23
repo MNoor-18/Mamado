@@ -1,51 +1,56 @@
 @import "tailwindcss";
 
 *{
-  transition: ease-out 1s;
+  transition: ease 0.3s;
 }
 
 body {
-  background: #0D1117;
+  background: #fafafa;
 }
 
 .navLinks {
-  @apply  font-semibold active:text-[#5ffbfc] hover:text-[#abf8f8];
+  @apply  font-semibold text-white;
 }
 
-.hero__myName {
-  @apply  text-3xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-b from-white to-[#5ffbfc] py-3;
+.secondary-bg {
+  @apply bg-amber-950 text-white
 }
 
-.hero__generalTitle {
-  @apply  text-xl sm:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-b from-white to-[#5ffbfc] py-5;
+.hero__big-title {
+  @apply  py-3 text-3xl font-bold text-transparent md:text-5xl lg:text-7xl bg-clip-text bg-gradient-to-b from-amber-950 to-amber-600;
+}
+
+.hero__subtitle {
+  @apply  py-5 text-xl font-bold text-transparent sm:text-4xl bg-clip-text bg-gradient-to-b from-amber-950 to-amber-600;
 }
 
 .title-gradient {
-  @apply text-2xl sm:text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-b from-white to-[#5ffbfc] py-5;
+  @apply py-5 text-2xl font-bold text-transparent sm:text-3xl md:text-4xl bg-clip-text bg-gradient-to-b from-amber-950 via-amber-900 to-amber-600;
 }
 
 .subtitle-gradient {
-  @apply text-xl font-bold text-transparent bg-clip-text bg-gradient-to-b from-white to-[#5ffbfc] py-2;
+  @apply py-2 text-xl font-bold text-transparent bg-clip-text bg-gradient-to-b from-amber-950 to-amber-600;
 }
 
 .card-base {
-  @apply bg-[#1C1F26] border border-[#21262D] rounded-md lg:rounded-lg text-[#C9D1D9];
+  @apply bg-white rounded-md shadow-md lg:shadow-lg lg:rounded-lg text-neutral-700;
 }
 
 .btn-primary {
-  @apply cursor-pointer bg-[#5ffbfc] text-black rounded-md hover:bg-[#abf8f8] transition-colors duration-300;
+  @apply transition-colors duration-300 rounded-md cursor-pointer text-neutral-50 bg-amber-950 hover:bg-amber-900;
 }
 
-.section-container {
-  @apply bg-[#1A1E23] p-6 rounded-xl shadow-md text-[#C9D1D9];
-}
+/* .section-container {
+  @apply p-6 shadow-md bg-neutral-50 rounded-xl text-amber-950;
+} */
 
+/* no use */
 .skill-badge {
   @apply bg-[#2B2F36] text-[#C9D1D9] px-3 py-1 rounded text-sm;
 }
 
 .page-bg {
-  @apply bg-[#0D1117] text-[#C9D1D9];
+  @apply bg-neutral-50 text-amber-950;
 }
 
 .text-secondary {
@@ -53,11 +58,11 @@ body {
 }
 
 .border-base {
-  @apply border-[#21262D];
+  @apply border-amber-950;
 }
 
 .padding-x {
-  @apply px-6  lg:px-8 xl:px-16 2xl:px-24;
+  @apply px-6 lg:px-8 xl:px-16 2xl:px-24;
 }
 
 .padding-y {

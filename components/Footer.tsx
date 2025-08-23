@@ -1,41 +1,48 @@
-import Image from 'next/image';
+"use client";
+
+// import Image from 'next/image';
 import Link from 'next/link';
-import { NavbarLinks, copyrightMessage } from "@/constants";
-import SocialMedia from './SocialMedia';
+import { SocialMedia } from '@/components';
+import { ICopyright } from '@/types';
 
 
-const Footer = () => {
-
-  const navLinks = NavbarLinks.en;
+const Footer = ({ copyright, date }: { copyright: ICopyright, date: string}) => {
 
   return (
-    <footer className="w-full h-fit py-10 border-t-1 border-[#5ffbfc] page-bg padding-x flex flex-col items-center gap-3">
-        <div>
-          <div className="w-28 h-16 sm:w-32 sm:h-20 relative">
-            <Link href="/">
-                <Image src="/logo.png" alt="Logo" fill className="object-contain cursor-pointer " />
-            </Link>
-          </div>
-        </div>
+    <footer className="w-full h-fit py-10 border-t-1 border-[#5ffbfc] secondary-bg padding-x flex flex-col items-center gap-3">
 
-        <div className="flex flex-col items-center gap-6 *:w-fit">
-          <div>
-            <nav className="flex gap-2 sm:gap-4">
-              {navLinks.map((link) => {
-                // I have to change 
-                return(<Link className="text-sm navLinks" href={link.id} key={link.title} >{link.title}</Link>)
-              })}
-            </nav>
+        <div className="w-full flex justify-between items-center gap-6 *:w-fit">
+          <div className="relative h-16 w-28 sm:w-32 sm:h-20 flex items-center">
+            <Link href="/">
+              <h1 className="text-2xl font-bold sm:text-3xl md:text-4xl">Logo</h1>
+              {/* <Image src="/logo.png" alt="Logo" fill className="object-contain cursor-pointer " /> */}
+            </Link>
           </div>
 
           <div>
             <SocialMedia />
           </div>
+
+          <div className="flex items-center gap-2 text-gray-300 text-sm md:text-base">
+            <Link href="/">
+              <p>
+                Terms&Conditions
+              </p>
+            </Link>
+            
+            <Link href="/">
+              <p>
+                Privacy
+              </p>
+            </Link>
+          </div>
         </div>
 
         <hr className="w-full my-5 border-gray-500"/>
 
-        <p className="text-xs sm:text-sm text-gray-400 text-center sm:mt-4">© {new Date().getFullYear()} {copyrightMessage.en} </p>
+        <p className="text-xs text-center text-gray-400 sm:text-sm sm:mt-4">
+          {copyright}{`©${date}`}
+        </p>
     </footer>
   )
 }

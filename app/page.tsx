@@ -1,15 +1,16 @@
-// import { Hero, AboutMe, Service, Portfolio, Contact, Loading } from '@/components';
-import { Loading } from '@/components';
+import { Navbar, Hero, AboutMe, Service, Contact, Footer } from '@/components';
+import { hero, aboutMe, service, contact, copyrightMessage} from '@/constants';
 
 export default function Home() {
+
   return (
     <div className="overflow-x-hidden">
-      <Loading />
-      {/* <Hero /> */}
-      {/* <AboutMe /> */}
-      {/* <Service /> */}
-      {/* <Portfolio /> */}
-      {/* <Contact /> */}
+      <Navbar />
+      <Hero heroData={hero} /> 
+      <AboutMe aboutMeData={aboutMe} />
+      <Service serviceData={service} />
+      <Contact contactData={contact} />
+      <Footer date={`2025`} copyright={copyrightMessage}  />
     </div>
   );
 }
