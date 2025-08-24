@@ -1,0 +1,20 @@
+/* [next]/internal/font/google/roboto_65860a44.module.css [app-client] (css) */
+@font-face {
+  font-family: Roboto Fallback;
+  src: local(Arial);
+  ascent-override: 92.98%;
+  descent-override: 24.47%;
+  line-gap-override: 0.0%;
+  size-adjust: 99.78%;
+}
+
+.roboto_65860a44-module__RPkRaa__className {
+  font-family: Roboto, Roboto Fallback;
+  font-style: normal;
+}
+
+.roboto_65860a44-module__RPkRaa__variable {
+  --font-roboto: "Roboto", "Roboto Fallback";
+}
+
+/*# sourceMappingURL=%5Bnext%5D_internal_font_google_roboto_65860a44_module_css_f9ee138c._.single.css.map*/

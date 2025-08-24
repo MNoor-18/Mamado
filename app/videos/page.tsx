@@ -1,7 +1,7 @@
 const Videos = () => {
   return (
     <section>
-      Videos
+      <h1 className="title-gradient">Videos</h1>
     </section>
   )
 }

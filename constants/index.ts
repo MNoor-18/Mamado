@@ -3,6 +3,7 @@ import {
     IHero,
     IAboutMe,
     IService,
+    IAchievements,
     IContact,
     ISocialMedia,
     ICopyright
@@ -24,19 +25,37 @@ export const hero: IHero = {
 
 export const aboutMe: IAboutMe = {
     title: "عني",
-    subtitle: "من أكون؟",
-    skillsTitle: "مهاراتي",
-    description: "أنا مطور ويب شغوف، أمتلك خبرة في بناء مواقع ديناميكية ومتجاوبة.",
-    myData: "إليك بعض المعلومات عني..."
+    intro: "نؤمن أن الإنترنت اليوم هو نافذة للتواصل والمعرفة، لذلك حرصنا أن يكون موقعنا نقطة بداية لكم لاكتشاف المزيد. رسالتنا هي أن نكون قريبين من اهتماماتكم، وأن نضع بين أيديكم أداة مفيدة تضيف قيمة حقيقية في حياتكم اليومية.",
+}
+
+export const achievements: IAchievements = {
+    title: "إنجازاتي",
+    theAchievements: [
+        {
+            title: "إنجاز 1",
+            description: "وصف الإنجاز 1",
+            imageSRC: "/irover.png"
+        },
+        {
+            title: "إنجاز 2",
+            description: "وصف الإنجاز 2",
+            imageSRC: "/irover.png"
+        },
+        {
+            title: "إنجاز 3",
+            description: "وصف الإنجاز 3",
+            imageSRC: "/irover.png"
+        }
+    ]
 }
 
 export const service: IService = {
-    title: "خدمتي",
-    subtitle: "مطور واجهات أمامية",
+    title: "خدماتي",
+    subtitle: "التخصص",
     services: [
-        "تطوير صفحات الهبوط",
-        "تطوير المواقع الشخصية",
-        "تطوير تطبيقات الويب"
+        "وصف الخدمة المقدمة",
+        "وصف الخدمة المقدمة",
+        "وصف الخدمة المقدمة"
     ]
 }
 

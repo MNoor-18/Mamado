@@ -12,7 +12,7 @@ const Hero = ({ heroData }: { heroData: IHero }) => {
                     <h2 className="mb-2 hero__subtitle">
                         {heroData.subtitle}
                     </h2>
-                    <h3 className="mb-4 text-sm font-semibold text-neutral-700 sm:text-base lg:text-2xl">
+                    <h3 className="mb-4 text-lg font-semibold text-neutral-700 sm:text-base lg:text-2xl">
                         {heroData.subtitle}
                     </h3>
                 </div>

@@ -14,10 +14,7 @@ export interface IHero {
 
 export interface IAboutMe {
     title: string;
-    subtitle: string;
-    skillsTitle: string;
-    description: string;
-    myData: string;
+    intro: string;
 }
 
 export interface IAchievement {

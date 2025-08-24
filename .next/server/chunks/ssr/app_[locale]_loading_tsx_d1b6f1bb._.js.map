@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Mohammed%20Noor/MNoorPortfolio/app/%5Blocale%5D/loading.tsx"],"sourcesContent":["const Loading = () => (\r\n  <div className=\"w-screen h-screen fixed z-[10000] page-bg top-0 left-0 flex flex-col gap-2 justify-center items-center\">\r\n    <h1 className=\"text-5xl animate-pulse md:7xl font-bold text-transparent bg-clip-text bg-gradient-to-b from-white to-[#5ffbfc]\">\r\n      N\r\n    </h1>\r\n    <p className=\"text-white\">under maintenance</p>\r\n  </div>\r\n)\r\n\r\nexport default Loading;"],"names":[],"mappings":";;;;;AAAA,MAAM,UAAU,kBACd,8OAAC;QAAI,WAAU;;0BACb,8OAAC;gBAAG,WAAU;0BAAiH;;;;;;0BAG/H,8OAAC;gBAAE,WAAU;0BAAa;;;;;;;;;;;;uCAIf","debugId":null}}]
+}

@@ -4,7 +4,7 @@ import NavButton from './NavButton';
 import Hero from './Hero';
 import Title from './Title';
 import AboutMe from './AboutMe';
-import SkillCard from './SkillCard';
+import Achievements from './Achievements';
 import Service from './Service';
 import Contact from './Contact';
 import SocialMedia from './SocialMedia';
@@ -19,7 +19,7 @@ export {
     Hero,
     Title,
     AboutMe,
-    SkillCard,
+    Achievements,
     Service,
     Contact,
     SocialMedia,

@@ -1,0 +1,16 @@
+{
+  "node": {
+    "60b20290e650a82d6f3a80a2848d3ad4033f5d7c8f": {
+      "workers": {
+        "app/[locale]/page": {
+          "moduleId": "[project]/.next-internal/server/app/[locale]/page/actions.js { ACTIONS_MODULE0 => \"[project]/actions/getTranslation.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/[locale]/page": "rsc"
+      }
+    }
+  },
+  "edge": {}
+}

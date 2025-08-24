@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///E:/my%20profile/Developing/mamado/app/loading.tsx"],"sourcesContent":["const Loading = () => (\r\n  <div className=\"w-screen h-screen fixed z-[10000] page-bg top-0 left-0 flex flex-col justify-center items-center\">\r\n    <div className=\"border-t-4 rounded-full animate-spin border-amber-800 \" />\r\n  </div>\r\n)\r\n\r\nexport default Loading;"],"names":[],"mappings":";;;;;AAAA,MAAM,UAAU,kBACd,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YAAI,WAAU;;;;;;;;;;;uCAIJ","debugId":null}}]
+}

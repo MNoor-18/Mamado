@@ -1,0 +1,20 @@
+/* [next]/internal/font/google/tajawal_48ed9a73.module.css [app-client] (css) */
+@font-face {
+  font-family: Tajawal Fallback;
+  src: local(Arial);
+  ascent-override: 67.93%;
+  descent-override: 37.71%;
+  line-gap-override: 21.13%;
+  size-adjust: 94.66%;
+}
+
+.tajawal_48ed9a73-module__x5M5AW__className {
+  font-family: Tajawal, Tajawal Fallback;
+  font-style: normal;
+}
+
+.tajawal_48ed9a73-module__x5M5AW__variable {
+  --font-tajawal: "Tajawal", "Tajawal Fallback";
+}
+
+/*# sourceMappingURL=%5Bnext%5D_internal_font_google_tajawal_48ed9a73_module_css_f9ee138c._.single.css.map*/

@@ -40,7 +40,7 @@ const Navbar = () => {
       {menuIsOpen && (
         <div className="w-screen h-[calc(100vh-80px)] md:hidden fixed top-22 left-0 page-bg flex items-center justify-center"
           onClick={() => setMenuIsOpen(false) }>
-          <div className="flex flex-col items-center gap-4 w-sm h-fit">
+          <div className="flex flex-col items-center gap-4 text-amber-950 w-sm h-fit">
             <NavLinks className="flex flex-col items-center gap-2" />
 
             <NavButton url="/">
